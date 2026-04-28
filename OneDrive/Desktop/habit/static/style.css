@@ -1,0 +1,35 @@
+/* Custom styles */
+.card {
+    border-radius: 10px;
+}
+
+.list-group-item {
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.btn {
+    border-radius: 20px;
+}
+
+.progress {
+    height: 25px;
+    border-radius: 15px;
+}
+
+.progress-bar {
+    border-radius: 15px;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.bg-gradient {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
